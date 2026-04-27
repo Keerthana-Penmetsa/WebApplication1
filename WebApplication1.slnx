@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FunctionApp4/FunctionApp4.csproj" Id="e64fa987-e01d-48e5-b349-ccf5b438758e" />
+  <Project Path="WebApplication1/WebApplication1.csproj" />
+</Solution>
